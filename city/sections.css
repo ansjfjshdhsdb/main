@@ -1,0 +1,178 @@
+/* The six information tabs share the winter background and document typography. */
+.guide .tab-content:has(> :is(#org,#constitution,#roles,#honor,#faq,#reviews).active) {
+  padding: 20px 0 0 !important; background: transparent; border: 0; box-shadow: none; backdrop-filter: none;
+}
+.guide :is(#org,#constitution,#roles,#honor,#faq,#reviews) {
+  --surface: #202637e8; --line: #e5e9ff35; --accent: #d2c4f1;
+  font: 400 16px/1.55 Inter,Arial,sans-serif; text-align: left;
+}
+.guide #org { --accent: #cae6d3; }
+.guide #constitution, .guide #honor { --accent: #f0dfbb; }
+.guide :is(#org,#constitution,#roles,#honor,#faq,#reviews) .faq-title {
+  margin: 0 0 18px !important; padding: 0 !important; color: #fff;
+  font: 700 clamp(29px,4.2vw,55px)/1.08 Inter,Arial,sans-serif !important;
+  letter-spacing: -.05em; text-transform: none; text-align: left;
+}
+.guide :is(#org,#constitution,#roles) :is(.header-wrapper,.header) {
+  display: block; width: auto; text-align: left; padding: 0 !important; margin: 0 !important;
+}
+.guide #org .header-wrapper {
+  border-radius: 22px; background: linear-gradient(90deg,#cfe6d5 26%,#cfe6d5dd 60%,#cfe6d52e),url("/city/district.webp") right 54% / auto 155% no-repeat,#cfe6d5;
+  padding: clamp(18px,3vw,34px) !important; margin-bottom: 18px !important;
+}
+.guide #org .header-wrapper .faq-title { color: #212e30; margin: 0 !important; }
+.guide .org-section, .guide #rolesSection, .guide .faq-section, .guide .review-section {
+  padding: 0 !important; margin: 0 !important; max-width: none !important; width: 100%;
+  background: none; border: 0; box-shadow: none !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important; animation: none; transform: none;
+}
+.guide .org-section {
+  display: grid; grid-template-columns: minmax(190px,26%) minmax(0,1fr); align-items: start; gap: 0 24px;
+}
+.guide .org-section .pnaz { grid-column: 1; margin: 0 0 8px; text-align: left !important; color: var(--accent); font-weight: 600; }
+.guide .org-dropdown { grid-column: 1; width: 100%; margin: 0 !important; }
+.guide .org-dropdown-content {
+  position: relative; left: auto !important; isolation: isolate; display: grid; margin: 0; min-width: 0 !important; transform: none !important;
+  padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+  box-shadow: none; backdrop-filter: none;
+}
+.guide .org-dropbtn { display: none; }
+.guide .org-dropdown-item {
+  display: block; width: 100%; margin: 0; padding: 10px 13px !important; border: 0; border-radius: 14px;
+  background: transparent; color: #dbe0ec; font: 500 15px/1.35 Inter,Arial,sans-serif; text-align: left;
+}
+.guide .org-dropdown-item:hover { background: #ffffff12; }
+.guide .org-dropdown-item[aria-current=true] { background: var(--accent); color: #222637; font-weight: 650; }
+.guide [data-marker]::before {
+  content: "";
+  position: absolute;
+  inset: 0 var(--marker-inset, 0px) auto;
+  height: var(--marker-height);
+  transform: translateY(var(--marker-top));
+  border-radius: 14px;
+  background: var(--accent);
+  pointer-events: none;
+}
+.guide .org-dropdown-content { --marker-inset: 6px; }
+/* Blending the labels keeps them legible even while the marker crosses a row. */
+.guide .org-dropdown-content[data-marker] .org-dropdown-item {
+  position: relative;
+  background: transparent;
+  color: #f5f6fc;
+  mix-blend-mode: difference;
+}
+.guide .org-dropdown-content[data-marker] .org-dropdown-item:hover { text-decoration: underline; }
+@media (prefers-reduced-motion: no-preference) {
+  .guide [data-marker]::before {
+    transition-property: transform, height;
+    transition-duration: 360ms;
+    transition-timing-function: cubic-bezier(.35,0,.15,1);
+  }
+}
+.guide .section-index { min-width: 0; }
+.guide .org-content { min-width: 0; text-align: left; }
+.guide .org-tab-content.active {
+  box-sizing: border-box; width: 100%; margin: 0 !important; max-width: none; padding: clamp(18px,3.2vw,42px) !important;
+  border: 1px solid var(--line); border-radius: 24px !important; background: var(--surface);
+  box-shadow: none; backdrop-filter: blur(12px); overflow-wrap: anywhere;
+}
+.guide .org-tab-content.active > :first-child { margin-top: 0 !important; }
+.guide .org-tab-content :is(h1,h2,h3) { text-align: left !important; padding: 0; color: var(--accent); line-height: 1.25; }
+.guide .org-tab-content :is(h1,h2)::after { content: none; }
+.guide .org-tab-content :is(p,li) { text-align: left !important; max-width: 76ch; line-height: 1.65; }
+.guide .org-tab-content hr { margin: 22px 0; background: #d4dfed38; }
+.guide .org-tab-content :is(ul,ol) { padding-inline-start: 1.25em !important; }
+.guide .org-tab-content li { margin-block: .4em !important; }
+.guide .org-tab-content a { color: #d6caff; text-decoration: underline; text-underline-offset: .16em; }
+.guide .org-content .penalty {
+  display: block; box-sizing: border-box; padding: 11px 14px; margin: 9px 0 14px;
+  border: 1px solid #c6b6df40; border-radius: 14px; background: #b5a1da17; color: #f6effb; transform: none;
+}
+.guide .org-tab-content table { max-width: 100%; }
+.guide .org-tab-content table thead th, .guide .org-tab-content .rank-title {
+  background: var(--accent); color: #222637; text-align: left;
+}
+.guide .faq-section,.guide .review-section { max-width: 780px !important; }
+.guide .faq-item,.guide .review-card,.guide .honor-card,.guide .role-card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: none; backdrop-filter: blur(10px); overflow-wrap: anywhere;
+}
+.guide .faq-item.active { border-color: #c0b4dd8c; }
+.guide .faq-question { text-align: left; text-shadow: none; }
+.guide .faq-answer { text-align: left; line-height: 1.6; }
+.guide .faq-answer :is(ul,ol) { padding-inline-start: 1.4em; }
+.guide .review-card.active { border-radius: 22px !important; padding: clamp(20px,3vw,30px) !important; }
+.guide .review-card .review-content p { font: 500 clamp(16px,2.4vw,22px)/1.55 Inter,Arial,sans-serif; text-align: left; }
+.guide .honor-list { grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),400px)); padding: 0; justify-content: start; }
+.guide .honor-card { min-height: auto; padding: 20px; display: grid; grid-template-columns: 74px 1fr; gap: 4px 18px; text-align: left; }
+.guide .honor-card .honor-avatar { grid-row: span 2; width: 72px; height: 72px; border-radius: 18px; }
+.guide .honor-card h2 { align-self: end; color: var(--accent); margin: 0; font-size: 21px; }
+.guide .honor-card p { align-self: start; color: #dce0eb; font: 500 15px/1.45 Inter,Arial,sans-serif; }
+.guide #roles .layout-wrapper { display: grid; grid-template-columns: minmax(180px,24%) minmax(0,1fr); align-items: start; gap: 20px; }
+.guide #roles .desktop-categories { position: relative; isolation: isolate; width: 100%; gap: 4px; }
+.guide #roles .category { border-radius: 14px; background: var(--surface); color: #ecebf3; }
+.guide #roles .category.active,.guide #roles .mobile-category-btn { background: var(--accent); color: #231d30; }
+.guide #roles .category .dot { display: none; }
+.guide #roles .roles { padding: 0 !important; animation: none; width: 100%; max-width: none; margin: 0; }
+.guide #rolesContainer > .roles { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,290px),1fr)); gap: 10px; }
+/* The legacy category handler writes motion styles on the outer container.
+   Animate the newly rendered list once, including after rapid selections. */
+.guide #rolesContainer {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .guide .org-tab-content.active,
+  .guide #roles #rolesContainer > .roles,
+  .guide .review-card.active {
+    animation: guide-section-in 220ms cubic-bezier(.2,.7,.2,1);
+  }
+}
+@keyframes guide-section-in {
+  from { opacity: .55; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.guide #roles .role-card { margin: 0 !important; padding: 15px !important; transform: none; }
+.guide #roles .role-inner { flex-direction: row !important; align-items: center; text-align: left; gap: 14px !important; }
+.guide #roles .avatar { width: 52px !important; height: 52px !important; border-radius: 15px; box-shadow: none; transform: none; }
+.guide #roles .role-info { min-width: 0; text-align: left; }
+.guide #roles .role-profile-button { color: #f8f5ff; }
+.guide #roles .role-info a { color: var(--accent); }
+.guide #roles .mobile-category-btn { width: 100% !important; font: 650 16px Inter,Arial,sans-serif; animation: none; }
+.guide #roles .mobile-categories-dropdown { background: #292e40; color: white; }
+.guide #roles .mobile-category-item.active { background: #514a63; color: white; }
+.guide #roles [data-marker]::before { z-index: 1; }
+.guide #roles [data-marker] .category {
+  background: var(--surface);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.guide #roles [data-marker] .mobile-category-item { background: transparent; border-left-color: transparent; }
+.guide #roles [data-marker] .category-label {
+  position: relative;
+  z-index: 2;
+  mix-blend-mode: difference;
+  color: #f5f6fc;
+  pointer-events: none;
+}
+.guide #roles [data-marker] :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.guide #roles .mobile-categories-dropdown[data-finishing] { display: block; }
+.player-profile-dialog,#updatesModal,#pv-modal { background: #242839f5; color: #f4f1fa; border: 1px solid #c7cad947; border-radius: 22px; }
+#pv-modal { width: min(440px,94vw) !important; box-sizing: border-box; padding: clamp(18px,3vw,30px) !important; max-height: 85dvh; box-shadow: 0 16px 60px #0e11214d; }
+#pv-modal :is(.pv-close-btn,.pv-modal-link-button) { box-sizing: border-box; min-height: 44px; border: 0; background: #d0c4ec; color: #282132; box-shadow: none; text-shadow: none; }
+.player-profile-links a:first-child,.player-avatar-switch button.active { background: #d3c4f2; border-color: #d3c4f2; color: #282031; }
+.player-avatar-stage,.player-avatar-stage[data-mode="3d"] { background: #303448; }
+.player-profile-header p,.player-license-list p,.player-homes-empty { color: #d7d5e0; }
+@media(max-width:768px) {
+  .guide .org-section,.guide #roles .layout-wrapper { display: block; }
+  .guide .org-section .pnaz { margin-bottom: 6px !important; }
+  .guide .org-dropbtn { display: flex; width: 100% !important; box-sizing: border-box; color: #252c2d; border: 0; background: var(--accent); text-align: left; }
+  .guide .org-dropdown-content { display: none; margin: 6px 0 0; max-height: 48vh; overflow-y: auto; }
+  .guide .org-dropdown.active .org-dropdown-content,
+  .guide .org-dropdown-content[data-finishing] { display: grid; }
+  .guide .org-content { margin-top: 12px; }
+}
+@media(prefers-reduced-transparency:reduce) {
+  .guide :is(#org,#constitution,#roles,#honor,#faq,#reviews) { --surface: #232839; }
+}

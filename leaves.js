@@ -27,59 +27,6 @@
         box-shadow: 0 8px 24px rgba(0,0,0,.22);
       }
 
-      .falling-leaf-layer {
-        position: fixed;
-        inset: 0;
-        overflow: hidden;
-        pointer-events: none;
-        z-index: 1490;
-      }
-
-      .falling-leaf {
-        position: absolute;
-        top: -48px;
-        width: var(--leaf-size);
-        height: calc(var(--leaf-size) * .72);
-        border-radius: 85% 0 85% 0;
-        /* Змінено на помаранчевий градієнт */
-        background: linear-gradient(135deg, #ffb74d 0%, #f57c00 58%, #e65100 100%);
-        box-shadow: inset -2px -2px 3px rgba(100,30,0,.18);
-        transform-origin: 50% 50%;
-        user-select: none;
-        will-change: transform, opacity;
-        animation: leaf-fall var(--leaf-duration) linear forwards;
-        opacity: 0;
-        filter: drop-shadow(0 2px 3px rgba(0,0,0,.18));
-      }
-
-      .falling-leaf::after {
-        content: '';
-        position: absolute;
-        left: 48%;
-        top: 12%;
-        width: 1px;
-        height: 82%;
-        background: rgba(128,40,0,.45);
-        transform: rotate(-42deg);
-        transform-origin: center;
-      }
-
-      @keyframes leaf-fall {
-        0% {
-          transform: translate3d(0, -50px, 0) rotate(0deg);
-          opacity: 0;
-        }
-        8% { opacity: .86; }
-        45% {
-          transform: translate3d(var(--leaf-drift-a), 48vh, 0) rotate(210deg);
-        }
-        92% { opacity: .8; }
-        100% {
-          transform: translate3d(var(--leaf-drift-b), 108vh, 0) rotate(470deg);
-          opacity: 0;
-        }
-      }
-
       @media (max-width: 600px) {
         .pv-roblox-avatar {
           width: 94px;
@@ -88,9 +35,6 @@
         }
       }
 
-      @media (prefers-reduced-motion: reduce) {
-        .falling-leaf-layer { display: none !important; }
-      }
     `;
     document.head.appendChild(style);
   }
@@ -226,46 +170,7 @@
     observer.observe(rolesContainer, { childList: true, subtree: true });
   }
 
-  function installLeaves() {
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
-    if (document.querySelector('.falling-leaf-layer')) return;
-
-    const layer = document.createElement('div');
-    layer.className = 'falling-leaf-layer';
-    layer.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(layer);
-
-    const spawnLeaf = () => {
-      if (document.hidden) return;
-      if (layer.childElementCount >= 20) return;
-
-      const leaf = document.createElement('span');
-      leaf.className = 'falling-leaf';
-      leaf.style.left = `${Math.random() * 96}%`;
-      leaf.style.setProperty('--leaf-size', `${14 + Math.random() * 12}px`);
-      leaf.style.setProperty('--leaf-duration', `${6 + Math.random() * 6}s`); 
-      leaf.style.setProperty('--leaf-drift-a', `${-45 + Math.random() * 90}px`);
-      leaf.style.setProperty('--leaf-drift-b', `${-80 + Math.random() * 160}px`);
-      layer.appendChild(leaf);
-
-      leaf.addEventListener('animationend', () => leaf.remove(), { once: true });
-    };
-
-    const schedule = () => {
-      const delay = 800 + Math.random() * 800; 
-      window.setTimeout(() => {
-        spawnLeaf();
-        if (Math.random() < 0.45) window.setTimeout(spawnLeaf, 200 + Math.random() * 400);
-        schedule();
-      }, delay);
-    };
-
-    window.setTimeout(spawnLeaf, 500);
-    schedule();
-  }
-
   injectStyles();
   installAvatarHook();
   installRoleAvatarHook();
-  installLeaves();
 })();
