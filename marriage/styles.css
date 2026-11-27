@@ -8,7 +8,7 @@ body::before { content: none; }
   min-height: clamp(215px,26vw,320px); padding: clamp(24px,4vw,52px);
   border-radius: 22px;
   background: linear-gradient(90deg,#1b1c2a 33%,#1b1c2a40 62%,transparent 85%),
-    url("/city/square.webp") right 45% / 68% auto no-repeat,#1b1c2a;
+    url("../city/square.webp") right 45% / 68% auto no-repeat,#1b1c2a;
 }
 .registry-cover h1 { margin: 0; color: #f0eef9; font-size: clamp(44px,6vw,80px); line-height: 1; }
 .registry-cover p { max-width: 25ch; margin: 10px 0 0; color: #eeeaf2; font: 500 clamp(15px,1.7vw,20px)/1.35 Inter,Arial,sans-serif; }
@@ -66,7 +66,7 @@ body::before { content: none; }
   .page-mast img { width: 86px; }
   .registry-cover {
     background: linear-gradient(0deg,#181a29f0 0%,#181a2980 47%,#181a2900 85%),
-      url("/city/square.webp") center 40% / cover no-repeat,#1b1c2a;
+      url("../city/square.webp") center 40% / cover no-repeat,#1b1c2a;
   }
   .registry-actions { gap: 6px; }
   .registry-links { gap: 0 14px; }

@@ -8,7 +8,7 @@ body::after { content: none; }
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: linear-gradient(155deg, #0e1120b8, #10142670 60%, #10121dba),
-    url("/city/square.webp?v=2") 45% 52% / cover no-repeat, #232839;
+    url("../city/square.webp?v=2") 45% 52% / cover no-repeat, #232839;
 }
 .guide-mast,.guide { width: min(1250px,92%); margin: 0 auto; }
 .guide-mast { display: flex; justify-content: space-between; align-items: center; height: 70px; border-bottom: 1px solid #37353d; }
@@ -209,7 +209,7 @@ body:has(#ruleModal[style*="block"]) #modalBackdrop { background: #0b0d193d; -we
     background: #242836; -webkit-backdrop-filter: none; backdrop-filter: none;
   }
 }
-#fortunePaper { background-image: url(/img/fortune-paper-winter.webp); }
+#fortunePaper { background-image: url(../img/fortune-paper-winter.webp); }
 @media(max-width:768px) {
   .guide .tab-container + .photo-note { margin-top: 16px !important; }
   .guide .tab-container { width: 100% !important; max-width: none !important; margin: 16px 0 0 !important; }

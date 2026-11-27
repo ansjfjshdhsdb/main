@@ -2,7 +2,7 @@
 const galleryLink = location.hash === '#gallery';
 const hasHandbookQuery = [...new URLSearchParams(location.search).keys()].some(key => !/^(utm_|gclid$|fbclid$)/i.test(key));
 if (!galleryLink && (location.hash || hasHandbookQuery)) {
-  location.replace('/guide.html' + location.search + location.hash);
+  location.replace('./guide.html' + location.search + location.hash);
 } else {
   const reel = document.querySelector('.reel');
   const buttons = [...reel.querySelectorAll('.filmstrip button')];
