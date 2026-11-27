@@ -90,7 +90,7 @@ button,summary { cursor: pointer; }
 .book-art b { display: block; font: italic clamp(52px,5.5vw,86px)/1 Georgia,serif; margin-top: 8%; }
 .book-art i { display: block; border-bottom: 1px solid #aba28e; }
 .map-art { --tilt: -13deg; width: 48%; aspect-ratio: 1; right: -5%; bottom: -19%; transform: rotate(var(--tilt)); background: #e4eada; padding: 6px; border-radius: 4px; box-shadow: 1px 9px 20px #26382945; }
-.map-art div { height: 100%; background: linear-gradient(100deg,transparent 32%,#0003 33%,#fff5 34%,transparent 36%,transparent 63%,#0003 65%,#fff6 66%,transparent 69%),url(/img/map.webp) 66% 60% / 245%; filter: saturate(.55); }
+.map-art div { height: 100%; background: linear-gradient(100deg,transparent 32%,#0003 33%,#fff5 34%,transparent 36%,transparent 63%,#0003 65%,#fff6 66%,transparent 69%),url(../img/map.webp) 66% 60% / 245%; filter: saturate(.55); }
 .map-marker { position: absolute; left: 42%; top: 29%; width: 20px; height: 20px; border: 6px solid #4c3879; background: #ddd0fa; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: -2px 2px 3px #0004; }
 .service:hover :is(.pass-art,.book-art,.map-art) { transform: translateY(-6px) rotate(calc(var(--tilt) + 4deg)); }
 .city-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid var(--line); padding: 24px 0 35px; color: #aaa9ac; font-size: 12px; }

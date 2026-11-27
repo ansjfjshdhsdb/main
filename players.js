@@ -171,7 +171,7 @@ const players = {
             "username": "Rostyk_gej71",
             "role": "Водій лімузина",
             "telegram": "t.me/Kotro71",
-            "avatar": "/img/avatar/marriage/Rostyk_gej71.webp"
+            "avatar": "./img/avatar/marriage/Rostyk_gej71.webp"
         }
     ],
     "НПС": [

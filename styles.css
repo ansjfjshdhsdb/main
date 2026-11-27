@@ -52,13 +52,13 @@ body {
   position: relative;
   background:
     linear-gradient(rgba(0, 0, 0, 0.699), rgba(0, 0, 0, 0.735)),
-    url("/img/фон.jpg") center/cover no-repeat;
+    url("./img/фон.jpg") center/cover no-repeat;
   overflow-y: scroll;
 }
 body::before {
   background:
     linear-gradient(rgba(0, 0, 0, 0.71), rgba(0, 0, 0, 0.559)),
-    url("/img/фон.jpg") center/cover no-repeat;
+    url("./img/фон.jpg") center/cover no-repeat;
   z-index: -2;
 }
 body::after {
@@ -487,14 +487,14 @@ hr {
   border: none;
   border-radius: 6px;
   cursor: pointer;
-  background-image: url("/img/copy-link.png");
+  background-image: url("./img/copy-link.png");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
   transition: 0.2s;
 }
 #modalShareLink button.copy-link-btn.copied {
-  background-image: url("/img/check.png");
+  background-image: url("./img/check.png");
 }
 #modalShareLink button:hover,
 .feedback-button:hover {
@@ -1127,7 +1127,7 @@ div[data-id="rule-28"] a {
     box-shadow 0.3s;
   font-style: italic;
   margin-top: 0;
-  background-image: url("/img/лупа-сайт.png");
+  background-image: url("./img/лупа-сайт.png");
   background-repeat: no-repeat;
   background-position: 12px center;
   background-size: 20px 20px;
@@ -1177,7 +1177,7 @@ div[data-id="rule-28"] a {
   position: fixed;
   bottom: 10px;
   right: 55px;
-  background: url("/img/visibility.png") 8px center/18px 18px no-repeat;
+  background: url("./img/visibility.png") 8px center/18px 18px no-repeat;
   color: #fff;
   padding: 6px 10px 6px 32px;
   border-radius: 6px;
@@ -1564,7 +1564,7 @@ div[data-id="rule-4"] li {
   z-index: 9999;
 }
 .fortune-paper {
-  background: url("/img/fortune-paper.webp") center/contain no-repeat;
+  background: url("./img/fortune-paper.webp") center/contain no-repeat;
   color: #4b2e0d;
   padding: 100px 120px;
   width: 1000px;
