@@ -554,7 +554,7 @@ window.licenses = {
     "Xxha7axx": {"username":"Xxha7axx","status":"6769","telegram":"@xp1vo"},
 
     // Y 
-    "YTNEON_2": {"username:"YTNEON_2","status:A21321","telegram":"@crypto_otvetctvenniy"}
+    "YTNEON_2": {"username":"YTNEON_2","status":"A21321","telegram":"@crypto_otvetctvenniy"},
     
     // Z
     "Zoomsos123": {"status":"A5353","telegram":"5339606531"},
