@@ -31,7 +31,6 @@ window.licenses = {
 
     // Y
     "Yffgjjifh": {"status":"Дійсна","expiry":"10.09.2027","telegram":"5367053785","username":"Yffgjjifh"},
-    "YTNEON_2": {"username":"YTNEON_2","status":"дійсна","expiry":"15.09.2026","telegram":"@userh1pek"},
   },
   "business": [
     {"username":"XxsSashaxxjj","status":"7696678842","role":"Грант Плюс","telegram":"1921850684"},
