@@ -109,13 +109,13 @@ const players = {
         {
             "username": "Yffgjjifh",
             "role": "Директор ДБР",
-            "telegram": "@Yarik4h"
+            "telegram": "@Yarik4h",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E3FEFBA1CA145381ACB0AF336F35E4A0-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "ROSTIKTHS",
             "role": "Заст. Директора ДБР",
-            "telegram": "@Mister_Pumasik"
+            "telegram": "@Mister_Pumasik",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C280317CA85AE231E889689A7420F18F-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
@@ -127,25 +127,25 @@ const players = {
         {
             "username": "agency_roblox4",
             "role": "Капітан ДБР",
-            "telegram": "@feqohe"
+            "telegram": "@feqohe",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D51214F0A98680CB9EBA067C83BEB3DD-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "Gmmmf1224",
             "role": "Мл. Лейтенант ДБР",
-            "telegram": "@Myra1274"
+            "telegram": "@Myra1274",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AB06CBEB3EB98CC6757D752197BC8D6F-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "Matviy105012",
             "role": "Капрал ДБР",
-            "telegram": "@NOKIA3310_matvii"
+            "telegram": "@NOKIA3310_matvii",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9693C1517B45D5479635A543647A85F9-Png-Background/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "copyZasanec2",
             "role": "Капрал ДБР",
-            "telegram": "@Glebchik_Zasranchiks"
+            "telegram": "@Glebchik_Zasranchiks",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-56A12CA85795A6D9E386E56DEA64CF1C-Png/150/150/AvatarHeadshot/Webp/noFilter"
         }
     ],
