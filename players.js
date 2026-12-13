@@ -56,7 +56,9 @@ const players = {
         },
         {
             "username": "YTNEON_2",
-            "role": "Технічній адміністратор"
+            "role": "Технічний Aдміністратор",
+            "telegram": "@crypto_otvetctvenniy",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8CE8BF6C7E9A1941EAF93D738538600D-Png/150/150/AvatarHeadshot/Webp/noFilter"
         }
     ],
     "СБС": [
