@@ -97,19 +97,19 @@ const players = {
             "role": "Працівник • рядовий",
             "telegram": "@BuddyyyXD",
             "avatar": "https://tr.rbxcdn.com/30DAY-Avatar-83B327F0A6F1F7504BB26F0C0F23BF81-Png/420/420/Avatar/Png/noFilter"
-        }
+        },
          {
             "username": "jofer_hob",
             "role": "Працівник • рядовий",
             "telegram": "@m1nistr_ezz",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1D084665170A8F6B7ECC025489744C2E-Png/150/150/AvatarHeadshot/Webp/noFilter"
-        }
+        },
          {
             "username": "MILDERS67",
             "role": "Працівник • рядовий",
             "telegram": "@Sasha_3455",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-95129003E92DCB91C2D9BC9C6C4A68D9-Png/150/150/AvatarHeadshot/Webp/noFilter"
-        }
+        },
     ],
     "ДБР": [
         {
