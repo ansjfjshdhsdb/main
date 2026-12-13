@@ -65,36 +65,30 @@ const players = {
         {
             "username": "DariySmertnk",
             "role": "Директор СБС",
-            "telegram": "t.me/dariysmertnk",
+            "telegram": "@dariysmertnk",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A7DD1261E43F9172BA9573C922E0C5F9-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
         {
             "username": "Bohdan1031",
-            "role": "Працівник СБС | Керівник ЦРС",
+            "role": "Працівник СБС • Лейтенант",
             "telegram": "@zefirpvp",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B2F70ED77E65AADE277244A5D336D1DC-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
         {
-            "username": "kolopohv",
-            "role": "Працівник • старшина",
-            "telegram": "@KairoGlol",
-            "avatar": "https://tr.rbxcdn.com/30DAY-Avatar-8AE1A8DE9917A22218945BAB20CFEB7A-Png/420/420/Avatar/Png/noFilter"
-        },
-        {
             "username": "sasha_me68",
-            "role": "Працівник • молодший сержант",
+            "role": "Працівник • сержант",
             "telegram": "@KatanaPurple",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4B905B104F13CA21CBE595CB694DBAB5-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
         {
             "username": "SIGMA2019827",
-            "role": "Працівник СБС | рядовий",
+            "role": "Працівник СБС • Молодший Сержант",
             "telegram": "@LMx_Shu",
             "avatar": "https://tr.rbxcdn.com/30DAY-Avatar-2AD35F707ABB3A5C87F0AC886CB87EB1-Png/420/420/Avatar/Png/noFilter"
         },
         {
             "username": "CAMERA_MEN2014",
-            "role": "Працівник СБС|Рядовий",
+            "role": "Працівник СБС • Молодший Сержант",
             "telegram": "@BOSHKA_N1",
             "avatar": "https://tr.rbxcdn.com/30DAY-Avatar-4215894C26B619BF85AEDE2D1BADD648-Png/420/420/Avatar/Png/noFilter"
         },
@@ -103,6 +97,18 @@ const players = {
             "role": "Працівник • рядовий",
             "telegram": "@BuddyyyXD",
             "avatar": "https://tr.rbxcdn.com/30DAY-Avatar-83B327F0A6F1F7504BB26F0C0F23BF81-Png/420/420/Avatar/Png/noFilter"
+        }
+         {
+            "username": "jofer_hob",
+            "role": "Працівник • рядовий",
+            "telegram": "@m1nistr_ezz",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1D084665170A8F6B7ECC025489744C2E-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        }
+         {
+            "username": "MILDERS67",
+            "role": "Працівник • рядовий",
+            "telegram": "@Sasha_3455",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-95129003E92DCB91C2D9BC9C6C4A68D9-Png/150/150/AvatarHeadshot/Webp/noFilter"
         }
     ],
     "ДБР": [
