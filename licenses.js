@@ -100,7 +100,6 @@ window.licenses = {
     "Po_po171": {"role":"Капрал ДБР","status":"332622","telegram":"6221089320"},
 
     // S
-    "SIGMA2019827": {"role":"Сержант ДБР","status":"917837","telegram":"8378012679"},
     "Slammed310": {"role":"Старший сержант ДБР","status":"109602","telegram":"6026275163"},
 
     // Y
