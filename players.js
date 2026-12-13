@@ -109,48 +109,44 @@ const players = {
         {
             "username": "Yffgjjifh",
             "role": "Директор ДБР",
-            "telegram": "5367053785"
+            "telegram": "@Yarik4h"
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E3FEFBA1CA145381ACB0AF336F35E4A0-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "ROSTIKTHS",
-            "role": "Заступник ДБР",
+            "role": "Заст. Директора ДБР",
             "telegram": "@Mister_Pumasik"
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C280317CA85AE231E889689A7420F18F-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "Po_po171",
-            "role": "Капітан",
-            "telegram": "https://t.me/Fola1d",
+            "role": "Капітан ДБР",
+            "telegram": "@Fola1d",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8C09D9D92857D9B0AA45F0DF8A7ECDA1-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
         {
-            "username": "DoggyGames_TV24",
-            "role": "Мл. Лейтенант",
-            "telegram": "@Doggy_Arrrr"
-        },
-        {
             "username": "agency_roblox4",
-            "role": "Капітан",
+            "role": "Капітан ДБР",
             "telegram": "@feqohe"
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D51214F0A98680CB9EBA067C83BEB3DD-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "Gmmmf1224",
-            "role": "Сержант",
+            "role": "Мл. Лейтенант ДБР",
             "telegram": "@Myra1274"
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AB06CBEB3EB98CC6757D752197BC8D6F-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
-            "username": "KILLER_00803",
-            "role": "Курсант ДБР",
-            "telegram": "@Ivannoneivan2015"
-        },
-        {
-            "username": "MILDERS67",
+            "username": "Matviy105012",
             "role": "Капрал ДБР",
-            "telegram": "@Sasha_3455"
+            "telegram": "@NOKIA3310_matvii"
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9693C1517B45D5479635A543647A85F9-Png-Background/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "copyZasanec2",
             "role": "Капрал ДБР",
-            "telegram": "@Glebgonko"
+            "telegram": "@Glebchik_Zasranchiks"
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-56A12CA85795A6D9E386E56DEA64CF1C-Png/150/150/AvatarHeadshot/Webp/noFilter"
         }
     ],
     "Суд": [
