@@ -109,7 +109,7 @@ const players = {
             "role": "Працівник • рядовий",
             "telegram": "@Sasha_3455",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-95129003E92DCB91C2D9BC9C6C4A68D9-Png/150/150/AvatarHeadshot/Webp/noFilter"
-        },
+        }
     ],
     "ДБР": [
         {
