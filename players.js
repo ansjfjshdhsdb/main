@@ -187,7 +187,20 @@ const players = {
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E913BC846B4C63706C0E103F604EB4D9-Png/150/150/AvatarHeadshot/Webp/noFilter"
         }
     ],
-    "Мерія": [],
+    "Мерія": [
+         {
+            "username": "Yezh1lya",
+            "role": "Мер",
+            "telegram": "t.me/Absolute_WT",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-643F04F1852A5F857E7D0ED2FEED21D7-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        },
+         {
+            "username": "hdyfudjfv",
+            "role": "Заступниця Мера",
+            "telegram": "t.me/ItsFurka",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A7931EBE1001A6315631AF9DE530C002-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        }
+    ],
     "ДАРШ": [
         {
             "username": "XxsSashaxxjj",
