@@ -186,8 +186,6 @@ const players = {
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1290420954AF9DDF74699118861FCD63-Png/150/150/AvatarHeadshot/Png/noFilter"
         }
     ],
-    "МВС": [],
-    "Прокуратура": [],
     "Інше": [
         {
             "username": "Andrew_01174",
@@ -195,11 +193,11 @@ const players = {
             "telegram": "8377880216",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F3E80E05FD28B906F106F78AE3F59C4B-Png/420/420/AvatarHeadshot/Png/noFilter"
         },
-        {
-            "username": "Itz_raose",
-            "role": "Технічний Адміністратор",
-            "telegram": "1431122546",
-            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-79FC02DDBDB3C3CBC41387AE4B651AF3-Png/150/150/AvatarHeadshot/Png/noFilter"
-        }
-    ]
+        { 
+            "username": "YTNEON_2",
+            "role": "Технічний Aдміністратор",
+            "telegram": "@crypto_otvetctvenniy",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8CE8BF6C7E9A1941EAF93D738538600D-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        },
+    ],
 };
