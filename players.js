@@ -24,15 +24,15 @@ const players = {
             "telegram": "5262299554",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6BFE2CCC933544A43F2960DEB2B73826-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
-        {
-            "username": "Andrew_01174",
-            "role": "R1 Адміністратор Патрульний | Технічний Адміністратор",
-            "telegram": "8377880216",
-            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F3E80E05FD28B906F106F78AE3F59C4B-Png/420/420/AvatarHeadshot/Png/noFilter"
+       {
+            "username": "YTNEON_2",
+            "role": "R3 Старший Адміністратор | Технічний Адміністратор",
+            "telegram": "t.me/crypto_otvetctvenniy",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8CE8BF6C7E9A1941EAF93D738538600D-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
         {
             "username": "agency_roblox4",
-            "role": "R1c Адміністратор-Комунікатор",
+            "role": "Адмін-івентник",
             "telegram": "t.me/D_201_k",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C5C4F14496A7F94A12B8D9A1F0F24718-Png/150/150/AvatarHeadshot/Webp/noFilter"
         },
@@ -43,9 +43,39 @@ const players = {
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B2B00BD9F45C8E4FB5D999C3538BBA3A-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
         {
+            "username": "mauakowskiy",
+            "role": "Адмін-помічник",
+            "telegram": "t.me/hdnzq",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FA3ABE13A137E14BB971D8D13800ECAC-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        },
+        {
+            "username": "eeeeyegeggegehux",
+            "role": "Адмін-помічник",
+            "telegram": "t.me/JonDR_9620R",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D11831738B4299D6ECDDBBBFD8C54FD7-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        },
+        {
+            "username": "krutoi_chel1331",
+            "role": "Адмін-помічник",
+            "telegram": "t.me/erch1k",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C00E9F783D6F8AA308339FB17201E1BF-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        },
+        {
+            "username": "sergij18",
+            "role": "Адмін-помічник",
+            "telegram": "t.me/@gobxg",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E5CC33E7C8EEE48592B08C86828131AB-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        },
+        {
+            "username": "sqw1zy_n7",
+            "role": "Адмін-помічник",
+            "telegram": "t.me/sqw1zyxx",
+            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-676193D636F141CE4B04240684B65378-Png/150/150/AvatarHeadshot/Webp/noFilter"
+        },
+        {
             "username": "LowSkillEnder",
-            "role": "R1a Адміністратор-Патрульний",
-            "telegram": "637760273",
+            "role": "Адмін-помічник",
+            "telegram": "t.me/iAmVedmak",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1C3FE0A661E4C51F26F60961A603EFDF-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
         {
@@ -53,12 +83,6 @@ const players = {
             "role": "Технічний Адміністратор.",
             "telegram": "1431122546",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-79FC02DDBDB3C3CBC41387AE4B651AF3-Png/150/150/AvatarHeadshot/Png/noFilter"
-        },
-        {
-            "username": "YTNEON_2",
-            "role": "Технічний Aдміністратор",
-            "telegram": "@crypto_otvetctvenniy",
-            "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8CE8BF6C7E9A1941EAF93D738538600D-Png/150/150/AvatarHeadshot/Webp/noFilter"
         }
     ],
     "СБС": [
