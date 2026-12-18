@@ -199,7 +199,7 @@ const players = {
             "role": "Заступниця Мера",
             "telegram": "t.me/ItsFurka",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A7931EBE1001A6315631AF9DE530C002-Png/150/150/AvatarHeadshot/Webp/noFilter"
-        }
+        },
     ],
     "ДАРШ": [
         {
