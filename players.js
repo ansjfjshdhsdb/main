@@ -20,7 +20,7 @@ const players = {
         },
         {
             "username": "Andrushka_pupsik",
-            "role": "R4 Головний Адміністратор | Технічний Адміністратор",
+            "role": "R4 Головний Адміністратор",
             "telegram": "5262299554",
             "avatar": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6BFE2CCC933544A43F2960DEB2B73826-Png/150/150/AvatarHeadshot/Png/noFilter"
         },
